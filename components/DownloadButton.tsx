@@ -17,7 +17,7 @@ interface Props {
  * The single primary action on the page.
  *
  * One label, repeated. Unbounce: 1 CTA converts at 13.5% vs 10.5% for 5+.
- * "Start 7 Days Free" over "Download" — specific-outcome CTAs beat generic
+ * "Start 3 Days Free" over "Download" — specific-outcome CTAs beat generic
  * verbs by ~31%, "Start {X} Days Free" is the proven winner in large-scale
  * mobile subscription testing, and "Download" names the visitor's cost
  * rather than their gain.
@@ -27,7 +27,7 @@ interface Props {
  */
 export default function DownloadButton({
   position,
-  label = "Start 7 Days Free",
+  label = "Start 3 Days Free",
   tone = "light",
   className = "",
   fullWidth = false,

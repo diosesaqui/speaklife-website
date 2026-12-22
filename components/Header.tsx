@@ -12,7 +12,7 @@ const NAV_LINKS = [
   { href: "/faq", label: "FAQ" },
 ] as const;
 
-const CTA_LABEL = "Start 7 Days Free";
+const CTA_LABEL = "Start 3 Days Free";
 
 /**
  * Minimal header.
@@ -27,7 +27,7 @@ const CTA_LABEL = "Start 7 Days Free";
  *
  * The panel closes on link selection, Escape, and route change.
  *
- * On desktop it becomes solid on scroll and keeps "Start 7 Days Free" reachable —
+ * On desktop it becomes solid on scroll and keeps "Start 3 Days Free" reachable —
  * same label as every other button on the page, so clicks aggregate to one
  * metric instead of fragmenting.
  */

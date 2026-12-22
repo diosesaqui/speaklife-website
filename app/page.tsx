@@ -24,7 +24,7 @@ const hero = {
 export const metadata: Metadata = {
   title: "SpeakLife — Speak God’s Word Over Every Storm | Christian Declaration App",
   description:
-    "Speak God’s Word out loud and walk in victory in your mind, health and provision. Daily declarations, audio and devotionals. 4.9 stars from 1,500+ ratings. Free on iPhone.",
+    "Speak God’s Word out loud and walk in victory in your mind, health and provision. Daily declarations, audio and devotionals. 4.9 stars from 2,100+ ratings. Free on iPhone.",
   alternates: { canonical: "https://www.speaklifebibleaffirmations.com" },
 };
 
@@ -168,8 +168,8 @@ export default function Home() {
                 <div className="animate-fade-up delay-3 mt-9 flex flex-col items-center gap-4 md:items-start">
                   <DownloadButton position="web-hero" className="w-full sm:w-auto" />
                   <p className="max-w-sm text-center text-sm text-white/50 md:text-left">
-                    Not sure? Try it free. If you don’t love it in your first
-                    week, cancel and you won’t be charged.
+                    Not sure? Try it free. Cancel before your 3 days are up and you
+                    won’t be charged.
                   </p>
                 </div>
 
@@ -202,7 +202,7 @@ export default function Home() {
           <div className="mx-auto grid max-w-4xl grid-cols-3 divide-x divide-black/[0.07] px-5 text-center">
             {[
               { big: RATING, small: "App Store rating" },
-              { big: "1,500+", small: "ratings and counting" },
+              { big: "2,100+", small: "ratings and counting" },
               { big: "2 min", small: "is a real day" },
             ].map((s) => (
               <div key={s.small} className="px-2">
@@ -500,7 +500,7 @@ export default function Home() {
             <div className="mt-10 flex flex-col items-center gap-4">
               <DownloadButton position="web-final" className="w-full sm:w-auto" />
               <p className="text-sm text-white/40">
-                7 days free · Cancel any time · No payment due now
+                3 days free · Cancel any time · No payment due now
               </p>
               <div className="mt-3">
                 <StarRating />

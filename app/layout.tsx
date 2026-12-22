@@ -33,7 +33,7 @@ const playfair = localFont({
 export const metadata: Metadata = {
   title: "SpeakLife — Speak God’s Word Over Every Storm | Christian Declaration App",
   description:
-    "Speak God’s Word out loud and walk in victory in your mind, health and provision. 4.9 stars from 1,500+ ratings. Free on iPhone.",
+    "Speak God’s Word out loud and walk in victory in your mind, health and provision. 4.9 stars from 2,100+ ratings. Free on iPhone.",
   metadataBase: new URL("https://www.speaklifebibleaffirmations.com"),
   openGraph: {
     siteName: "SpeakLife",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     title: "Speak God’s Word out loud. Walk in victory.",
     description:
-      "Daily declarations, audio and devotionals to renew your mind in Christ. 4.9 stars from 1,500+ ratings on the App Store.",
+      "Daily declarations, audio and devotionals to renew your mind in Christ. 4.9 stars from 2,100+ ratings on the App Store.",
   },
   twitter: {
     card: "summary_large_image",

@@ -46,11 +46,11 @@ iOS status bar and home indicator cropped off each one (low battery, silent-mode
 
 | Element | Copy |
 |---|---|
-| Trust line | ★ 4.9 · 1,500+ ratings on the App Store |
+| Trust line | ★ 4.9 · 2,100+ ratings on the App Store |
 | **H1** | **Speak God's Word out loud. Walk in victory in your mind, health and provision.** |
 | Subhead | Daily declarations, audio and devotionals to renew your mind in Christ. |
-| Button | Start 7 Days Free |
-| Microcopy | 7 days free · Cancel any time · No payment due now |
+| Button | Start 3 Days Free |
+| Microcopy | 3 days free · Cancel any time · No payment due now |
 | Desktop QR | **Point your phone camera here** / SpeakLife lives on your iPhone, where you'll actually use it. Scan to install in a few seconds. |
 
 **Phone mockup:** "TODAY'S DECLARATION" · *"I do not have a spirit of fear. I have power, love, and a sound mind."* · 2 Timothy 1:7 · button "Speak it out loud" · "5-day streak"
@@ -59,7 +59,7 @@ iOS status bar and home indicator cropped off each one (low battery, silent-mode
 
 ## 2. Proof strip
 
-**4.9** App Store rating · **1,500+** ratings and counting · **2 min** is a real day
+**4.9** App Store rating · **2,100+** ratings and counting · **2 min** is a real day
 
 ---
 
@@ -179,8 +179,8 @@ Each step shows its real screen, with that tab highlighted in the screenshot.
 
 | Question | Answer |
 |---|---|
-| Does SpeakLife cost anything? | The app is free to download and you can start using it right away. Premium unlocks the full library — every devotional, the full declaration set, and Bible Chat. You can try all of it free for 7 days and cancel any time from your App Store settings. |
-| Will I get charged the moment my free trial ends? | Only if you keep it. You get the full 7 days, and the trial runs through Apple — so you cancel in two taps from Settings → your name → Subscriptions, any time before day 7. Nothing is charged until then. |
+| Does SpeakLife cost anything? | The app is free to download and you can start using it right away. Premium unlocks the full library — every devotional, the full declaration set, and Bible Chat. You can try all of it free for 3 days and cancel any time from your App Store settings. |
+| Will I get charged the moment my free trial ends? | Only if you keep it. You get the full 3 days, and the trial runs through Apple — so you cancel in two taps from Settings → your name → Subscriptions, any time before day 3. Nothing is charged until then. |
 | How much time does this actually take? | Two minutes is a real day. Read the declaration, speak it out loud, go live your life. If you want more, the audio devotionals run three to five minutes — about the length of one song in the car. |
 | Do I have to say things out loud? That feels strange. | It feels strange for about a week, and then it doesn't. Speaking is the whole point — Scripture ties believing in your heart to confessing with your mouth (Romans 10:9–10), and Jesus spoke to the storm rather than about it. You can read silently and still get a lot from it. But the people who see their lives change are the ones who say it. |
 | Is this for my denomination? | SpeakLife is rooted in Scripture, not in a denomination. Every declaration is tied to a specific verse, and the verse is always shown so you can check it yourself. Readers from every tradition use it. |
@@ -193,8 +193,8 @@ Each step shows its real screen, with that tab highlighted in the screenshot.
 
 > **H2: Tomorrow morning, speak first.**
 > The storm is going to say something. Make sure it isn't the only voice in the room.
-> **[Start 7 Days Free]**
-> 7 days free · Cancel any time · No payment due now
+> **[Start 3 Days Free]**
+> 3 days free · Cancel any time · No payment due now
 
 ---
 
@@ -212,5 +212,5 @@ Subscriptions renew automatically unless cancelled at least 24 hours before the 
 ## Metadata (not visible, but it's what Google and shares show)
 
 - **Title:** SpeakLife — Speak God's Word Over Every Storm | Christian Declaration App
-- **Description:** Speak God's Word out loud and walk in victory in your mind, health and provision. Daily declarations, audio and devotionals. 4.9 stars from 1,500+ ratings. Free on iPhone.
+- **Description:** Speak God's Word out loud and walk in victory in your mind, health and provision. Daily declarations, audio and devotionals. 4.9 stars from 2,100+ ratings. Free on iPhone.
 - **Share card title:** Speak God's Word out loud. Walk in victory.

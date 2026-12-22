@@ -45,7 +45,7 @@ export default function StickyCTA() {
       <div className="border-t border-white/10 bg-[#1A264D]/95 px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur-md">
         <DownloadButton position="web-sticky" fullWidth />
         <p className="mt-2 text-center text-[11px] text-white/45">
-          ★ {RATING} · {RATING_COUNT_LABEL} ratings · 7 days free
+          ★ {RATING} · {RATING_COUNT_LABEL} ratings · 3 days free
         </p>
       </div>
     </div>

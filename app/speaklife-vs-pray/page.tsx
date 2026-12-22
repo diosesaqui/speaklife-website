@@ -71,8 +71,8 @@ const data: ComparisonData = {
     ["Life categories", "50 + all 66 Bible books", "Themed prayer plans"],
     ["Streaks & strength score", "✅", "Partial"],
     ["Pricing", "$12/mo · $49/yr", "Tiers from $1.99–$109.99"],
-    ["Free trial", "✅ 7-day", "✅"],
-    ["App Store rating", "⭐ 4.9 (1,500+)", "⭐ 4.8 (193,000)"],
+    ["Free trial", "✅ 3-day", "✅"],
+    ["App Store rating", "⭐ 4.9 (2,100+)", "⭐ 4.8 (193,000)"],
     ["Platform", "iOS", "iOS & Android"],
   ],
   coreDiffHeading: "The Core Difference: Declaring vs. Listening",
@@ -99,7 +99,7 @@ const data: ComparisonData = {
   bothHeading: "Can You Use Both?",
   bothBody:
     "Yes, and plenty do. SpeakLife in the morning to set your mouth for the day, Pray.com at night to fall asleep in the Word. Different hours, different jobs.",
-  ctaSub: "7-day free trial · Cancel any time",
+  ctaSub: "3-day free trial · Cancel any time",
 };
 
 export default function VsPray() {

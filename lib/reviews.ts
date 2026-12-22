@@ -101,7 +101,7 @@ export const REVIEWS: Review[] = [
   },
   {
     title: "Worth the Download!",
-    body: "Everything I’ve read has been rooted in Scripture — my requirement in my recent lifelong commitment to Jesus Christ. I highly recommend getting this app to ensure you are firmly rooted in the Truth.",
+    body: "I just found this App & everything I’ve read has been rooted in Scripture (My requirement in my recent Lifelong commitment to Jesus Christ! I highly recommend getting this App to ensure (like myself) you are firmly rooted in the Truth & the Light of Christ in a World of Darkness, Selfishness, & Deceit!",
     author: "HippyChick867",
   },
   {

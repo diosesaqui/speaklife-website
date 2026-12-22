@@ -72,8 +72,8 @@ const data: ComparisonData = {
     ["Write your own declarations", "✅", "❌"],
     ["Home screen widget", "✅", "Partial"],
     ["Pricing", "$12/mo · $49/yr", "Tiers from $4.99–$19.99"],
-    ["Free trial", "✅ 7-day", "✅"],
-    ["App Store rating", "⭐ 4.9 (1,500+)", "⭐ 4.9 (146,000)"],
+    ["Free trial", "✅ 3-day", "✅"],
+    ["App Store rating", "⭐ 4.9 (2,100+)", "⭐ 4.9 (146,000)"],
     ["Platform", "iOS", "iOS & Android"],
   ],
   coreDiffHeading: "The Core Difference: Understanding vs. Declaring",
@@ -100,7 +100,7 @@ const data: ComparisonData = {
   bothHeading: "Can You Use Both?",
   bothBody:
     "You can, though there's more overlap here than most pairs — SpeakLife already includes Bible Chat, so for most people it replaces rather than complements.",
-  ctaSub: "7-day free trial · Cancel any time",
+  ctaSub: "3-day free trial · Cancel any time",
 };
 
 export default function VsHaven() {

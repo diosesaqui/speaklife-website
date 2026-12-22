@@ -71,8 +71,8 @@ const data: ComparisonData = {
     ["Streaks & strength score", "✅", "Partial"],
     ["Monthly price", "$12/mo", "$9.99/mo"],
     ["Annual price", "$49/yr", "$39.99/yr"],
-    ["Free trial", "✅ 7-day", "✅"],
-    ["App Store rating", "⭐ 4.9 (1,500+)", "⭐ 4.9 (122,000)"],
+    ["Free trial", "✅ 3-day", "✅"],
+    ["App Store rating", "⭐ 4.9 (2,100+)", "⭐ 4.9 (122,000)"],
     ["Platform", "iOS", "iOS & Android"],
   ],
   coreDiffHeading: "The Core Difference: Speaking vs. Receiving",
@@ -99,7 +99,7 @@ const data: ComparisonData = {
   bothHeading: "Can You Use Both?",
   bothBody:
     "Easily. SpeakLife in the morning to set your mouth for the day, Abide at night to quiet it. Different practices, different hours.",
-  ctaSub: "7-day free trial · Cancel any time",
+  ctaSub: "3-day free trial · Cancel any time",
 };
 
 export default function VsAbide() {

@@ -18,8 +18,8 @@ This version has breaking changes — APIs, conventions, and file structure may 
 | Fact | Value |
 |---|---|
 | App Store rating | **4.9** |
-| Rating count | **1,500+** (was wrongly published as 2,400) |
-| Free trial | **7 days** (was wrongly published as 3 days on 6 pages) |
+| Rating count | **2,100+** (was wrongly published as 2,400) |
+| Free trial | **3 days** (set by the owner, Dec 2026; was 7) |
 | Price | **$12/month or $49/year** |
 | Brand colour | **SLBlue `#1A264D`** — from the iOS app's `Constants.SLBlue`, `rgb(0.1, 0.15, 0.3)` |
 | Accent | Gold `#c9a84c` |
@@ -44,7 +44,7 @@ Inflated `aggregateRating` in structured data is a Google rich-results violation
 
 ## Conversion architecture (don't undo these)
 
-- **One CTA label everywhere**: "Start 7 Days Free". Single-CTA pages convert materially better, and one label means clicks aggregate to one metric.
+- **One CTA label everywhere**: "Start 3 Days Free". Single-CTA pages convert materially better, and one label means clicks aggregate to one metric.
 - Every App Store link goes through `appStoreUrl(ct)` in `lib/appstore.ts`, which tags an Apple campaign token per position (`web-hero`, `web-sticky`, `web-reviews`, `web-mid`, `web-final`, `web-qr`, `web-banner`, `web-nav`). Set `NEXT_PUBLIC_APPLE_PROVIDER_TOKEN` in Vercel or none of it attributes.
 - Above the fold must contain: rating + count, benefit headline, subhead, one CTA, risk-reversal microcopy. Verify the CTA is above the fold at 375px height 667 before shipping hero changes.
 - Fonts are self-hosted in `app/fonts/`. Do not reintroduce a Google Fonts `<link>` — it blocks first paint.

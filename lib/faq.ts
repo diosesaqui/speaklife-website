@@ -8,11 +8,11 @@
 export const FAQ_ITEMS = [
   {
     q: "Does SpeakLife cost anything?",
-    a: "The app is free to download and you can start using it right away. Premium unlocks the full library — every devotional, the full declaration set, and Bible Chat. You can try all of it free for 7 days and cancel any time from your App Store settings.",
+    a: "The app is free to download and you can start using it right away. Premium unlocks the full library — every devotional, the full declaration set, and Bible Chat. You can try all of it free for 3 days and cancel any time from your App Store settings.",
   },
   {
     q: "Will I get charged the moment my free trial ends?",
-    a: "Only if you keep it. You get the full 7 days, and the trial runs through Apple — so you cancel in two taps from Settings → your name → Subscriptions, any time before day 7. Nothing is charged until then.",
+    a: "Only if you keep it. You get the full 3 days, and the trial runs through Apple — so you cancel in two taps from Settings → your name → Subscriptions, any time before day 3. Nothing is charged until then.",
   },
   {
     q: "How much time does this actually take?",

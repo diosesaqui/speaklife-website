@@ -38,9 +38,9 @@ export function appStoreUrl(ct: CtaPosition): string {
 }
 
 // ── Verified facts. Do not inflate these. ─────────────────────────────────
-// Source: App Store listing, checked 2026-08-10.
+// Source: App Store listing, checked 2026-12-22 (2,131 ratings, 4.89).
 // Spiegel Research Center: purchase likelihood peaks at 4.2–4.5 stars, not
 // 5.0 — a precise, imperfect number outperforms a vague perfect one.
 export const RATING = "4.9";
-export const RATING_COUNT = 1500;
-export const RATING_COUNT_LABEL = "1,500+";
+export const RATING_COUNT = 2100;
+export const RATING_COUNT_LABEL = "2,100+";
