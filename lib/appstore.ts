@@ -22,6 +22,7 @@ const PROVIDER_TOKEN = process.env.NEXT_PUBLIC_APPLE_PROVIDER_TOKEN ?? "";
 export type CtaPosition =
   | "web-hero"
   | "web-sticky"
+  | "web-reviews"
   | "web-mid"
   | "web-final"
   | "web-qr"

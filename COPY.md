@@ -44,15 +44,11 @@ iOS status bar and home indicator cropped off each one (low battery, silent-mode
 
 ## 1. Hero — above the fold
 
-**A/B test:** the headline is the only variable. Assignment is a 30-day sticky cookie, 50/50.
-
 | Element | Copy |
 |---|---|
 | Trust line | ★ 4.9 · 1,500+ ratings on the App Store |
-| **H1 — variant A** | **The storm doesn't get the last word.** |
-| Subhead A | Two minutes a day speaking God's promises out loud — over anxiety, fear, money, and whatever storm you're standing in right now. |
-| **H1 — variant B** | **Speak to your storm.** |
-| Subhead B | Jesus didn't pray about the storm. He spoke to it. Two minutes a day declaring God's promises over anxiety, fear, money — whatever you're facing. |
+| **H1** | **Speak God's Word out loud. Walk in victory in your mind, health and provision.** |
+| Subhead | Daily declarations, audio and devotionals to renew your mind in Christ. |
 | Button | Start 7 Days Free |
 | Microcopy | 7 days free · Cancel any time · No payment due now |
 | Desktop QR | **Point your phone camera here** / SpeakLife lives on your iPhone, where you'll actually use it. Scan to install in a few seconds. |
@@ -168,21 +164,12 @@ Each step shows its real screen, with that tab highlighted in the screenshot.
 
 ---
 
-## 9. Real reviews
+## 9. Real reviews (shown directly under the hero and proof strip)
 
 > **Eyebrow:** Straight from the App Store
-> **H2: 4.9 stars, and here's why**
+> **H2: Believers everywhere are speaking life. Hear them.**
 
-All six are verbatim (lightly trimmed for length, never reworded). Real usernames, real dates.
-
-| Reviewer | Title | Date |
-|---|---|---|
-| Heather L Compton | Amazing | Aug 22, 2025 |
-| chevonne818 | The best app ever made! | Jun 29 |
-| KathyAnn1434 | Transforming | Mar 1 |
-| Tripp7777777 | Amazing!! | May 16 |
-| HippyChick867 | Worth the Download! | Dec 31, 2024 |
-| mama and grandma for Jesus | Love this glorious App | Feb 17, 2025 |
+19 reviews, verbatim or trimmed, never reworded. Nine show at once and the rest open on "Read 10 more reviews". The text lives in `lib/reviews.ts`; the first 16 match the app's onboarding wall.
 
 **Excluded on purpose:** `Franchiz.king` (Bell's palsy) and `King.Franchiz` (layoff → 2x salary). Your accounts. The first now runs as the founder story above. The second is unused — **if you want it, it has to be labelled as yours too.**
 
@@ -225,5 +212,5 @@ Subscriptions renew automatically unless cancelled at least 24 hours before the 
 ## Metadata (not visible, but it's what Google and shares show)
 
 - **Title:** SpeakLife — Speak God's Word Over Every Storm | Christian Declaration App
-- **Description:** Reject the lie, declare the truth. Two minutes a day speaking God's promises out loud over anxiety, fear, money and every storm. 4.9 stars from 1,500+ ratings. Free on iPhone.
-- **Share card title:** The storm doesn't get the last word.
+- **Description:** Speak God's Word out loud and walk in victory in your mind, health and provision. Daily declarations, audio and devotionals. 4.9 stars from 1,500+ ratings. Free on iPhone.
+- **Share card title:** Speak God's Word out loud. Walk in victory.

@@ -3,6 +3,7 @@ import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CompareCards from "@/components/CompareCards";
+import { REVIEWS } from "@/lib/reviews";
 
 export const metadata: Metadata = {
   title: "Best Morning Devotional App for Christian Women (2026) — SpeakLife",
@@ -98,15 +99,12 @@ export default function MorningDevotional() {
             />
           </div>
 
-          <h2 className="text-2xl font-bold text-[#1a1a1a] mb-6" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>What Women Are Saying</h2>
+          <h2 className="text-2xl font-bold text-[#1a1a1a] mb-6" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>What Believers Are Saying</h2>
           <div className="grid md:grid-cols-2 gap-5 mb-14">
-            {[
-              { q: "I am a mom of 3 under 5. SpeakLife is the only devotional I've kept up with because it takes 3 minutes. Those 3 minutes change my whole morning.", a: "App Store Review ⭐⭐⭐⭐⭐" },
-              { q: "I used to fall off every Bible reading plan. SpeakLife is my anchor now — I do it before I check my phone and it sets the whole day.", a: "App Store Review ⭐⭐⭐⭐⭐" },
-            ].map(t => (
-              <div key={t.q} className="card-hover bg-white rounded-2xl p-7 shadow-sm border border-gray-100 border-t-4 border-t-[#c9a84c]">
-                <p className="text-gray-600 text-sm italic leading-relaxed mb-4">"{t.q}"</p>
-                <p className="text-gray-400 text-xs font-semibold">{t.a}</p>
+            {REVIEWS.filter((r) => ["gelwicks", "msmusicmaker"].includes(r.author)).map((r) => (
+              <div key={r.author} className="card-hover bg-white rounded-2xl p-7 shadow-sm border border-gray-100 border-t-4 border-t-[#c9a84c]">
+                <p className="text-gray-600 text-sm italic leading-relaxed mb-4">“{r.body}”</p>
+                <p className="text-gray-400 text-xs font-semibold">{r.author} · App Store review ⭐⭐⭐⭐⭐</p>
               </div>
             ))}
           </div>

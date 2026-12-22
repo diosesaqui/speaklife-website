@@ -45,7 +45,8 @@ Inflated `aggregateRating` in structured data is a Google rich-results violation
 ## Conversion architecture (don't undo these)
 
 - **One CTA label everywhere**: "Start 7 Days Free". Single-CTA pages convert materially better, and one label means clicks aggregate to one metric.
-- Every App Store link goes through `appStoreUrl(ct)` in `lib/appstore.ts`, which tags an Apple campaign token per position (`web-hero`, `web-sticky`, `web-mid`, `web-final`, `web-qr`, `web-banner`, `web-nav`). Set `NEXT_PUBLIC_APPLE_PROVIDER_TOKEN` in Vercel or none of it attributes.
+- Every App Store link goes through `appStoreUrl(ct)` in `lib/appstore.ts`, which tags an Apple campaign token per position (`web-hero`, `web-sticky`, `web-reviews`, `web-mid`, `web-final`, `web-qr`, `web-banner`, `web-nav`). Set `NEXT_PUBLIC_APPLE_PROVIDER_TOKEN` in Vercel or none of it attributes.
 - Above the fold must contain: rating + count, benefit headline, subhead, one CTA, risk-reversal microcopy. Verify the CTA is above the fold at 375px height 667 before shipping hero changes.
 - Fonts are self-hosted in `app/fonts/`. Do not reintroduce a Google Fonts `<link>` — it blocks first paint.
-- Homepage A/B test lives in `proxy.ts` (Next 16 renamed `middleware` → `proxy`), cookie `ab-hero`, variants in `heroVariants` in `app/page.tsx`.
+- The hero does one job: one sentence on what SpeakLife does and what makes it different. The headline A/B test (`proxy.ts`, cookie `ab-hero`) was retired in Dec 2026 when the owner chose this single message.
+- Reviews sit directly under the hero and live in `lib/reviews.ts`, which mirrors the iOS app's onboarding wall (`TestimonialWallView.swift`). Add reviews there, never inline on a page.

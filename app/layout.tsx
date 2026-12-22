@@ -33,20 +33,20 @@ const playfair = localFont({
 export const metadata: Metadata = {
   title: "SpeakLife — Speak God’s Word Over Every Storm | Christian Declaration App",
   description:
-    "Two minutes a day speaking God’s promises out loud — over anxiety, fear, money and every storm. 4.9 stars from 1,500+ ratings. Free on iPhone.",
+    "Speak God’s Word out loud and walk in victory in your mind, health and provision. 4.9 stars from 1,500+ ratings. Free on iPhone.",
   metadataBase: new URL("https://www.speaklifebibleaffirmations.com"),
   openGraph: {
     siteName: "SpeakLife",
     type: "website",
     locale: "en_US",
-    title: "The storm doesn’t get the last word.",
+    title: "Speak God’s Word out loud. Walk in victory.",
     description:
-      "Two minutes a day speaking God’s promises out loud. 4.9 stars from 1,500+ ratings on the App Store.",
+      "Daily declarations, audio and devotionals to renew your mind in Christ. 4.9 stars from 1,500+ ratings on the App Store.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "The storm doesn’t get the last word.",
-    description: "Speak God’s Word over anxiety, fear and every storm. Free on iPhone.",
+    title: "Speak God’s Word out loud. Walk in victory.",
+    description: "Daily declarations, audio and devotionals to renew your mind in Christ. Free on iPhone.",
   },
   // Apple Smart App Banner — free, one tag, 17.25% click-to-install
   // (Branch, 10M+ installs). iOS Safari only.

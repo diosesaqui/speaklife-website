@@ -36,13 +36,18 @@ export default function PageAnalytics() {
       (entries) => {
         for (const e of entries) {
           const id = e.target.id;
-          if (e.isIntersecting && id && !seen.has(id)) {
+          // Tall sections (the review wall on a phone) can never be 40%
+          // visible, so filling 40% of the screen counts too.
+          const read =
+            e.intersectionRatio >= 0.4 ||
+            e.intersectionRect.height >= window.innerHeight * 0.4;
+          if (read && id && !seen.has(id)) {
             seen.add(id);
             track("section_view", { section: id });
           }
         }
       },
-      { threshold: 0.4 }
+      { threshold: Array.from({ length: 21 }, (_, i) => i * 0.02) }
     );
 
     document.querySelectorAll("section[id]").forEach((el) => io.observe(el));

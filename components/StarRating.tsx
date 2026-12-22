@@ -20,7 +20,7 @@ export default function StarRating({
   const strong = tone === "light" ? "text-white" : "text-[#1A264D]";
 
   return (
-    <div className={`flex items-center justify-center gap-2.5 text-sm ${text} ${className}`}>
+    <div className={`flex items-center justify-center gap-2 whitespace-nowrap text-[13px] sm:gap-2.5 sm:text-sm ${text} ${className}`}>
       <span className="flex gap-0.5 text-gold" aria-hidden="true">
         {[0, 1, 2, 3, 4].map((i) => (
           <svg key={i} className="w-4 h-4" viewBox="0 0 20 20" fill="currentColor">
@@ -30,7 +30,7 @@ export default function StarRating({
       </span>
       <span>
         <strong className={`font-semibold ${strong}`}>{RATING}</strong>
-        <span className="mx-1.5 opacity-40">·</span>
+        <span className="mx-1 opacity-40 sm:mx-1.5">·</span>
         {RATING_COUNT_LABEL} ratings on the App Store
       </span>
     </div>

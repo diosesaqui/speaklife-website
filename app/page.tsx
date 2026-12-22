@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { cookies } from "next/headers";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -10,79 +9,24 @@ import StickyCTA from "@/components/StickyCTA";
 import DesktopHandoff from "@/components/DesktopHandoff";
 import DeclarationSampler from "@/components/DeclarationSampler";
 import FAQ from "@/components/FAQ";
+import ReviewWall from "@/components/ReviewWall";
 import { FAQ_ITEMS } from "@/lib/faq";
 import PageAnalytics from "@/components/PageAnalytics";
 import { APP_ID, APP_SLUG, RATING, RATING_COUNT } from "@/lib/appstore";
 
-/* ─────────────────────────────────────────────────────────────────────────
-   A/B TEST — headline only.
-   Only headline, hero, CTA and offer tests are worth running: they produce
-   winners ~24% of the time, versus <6% for cosmetic changes, and 78% of all
-   A/B tests come back inconclusive. One variable at a time.
-   Assignment happens in middleware.ts (cookie `ab-hero`, 30-day sticky).
-   ───────────────────────────────────────────────────────────────────────── */
-const heroVariants: Record<string, { headline: string; sub: string }> = {
-  a: {
-    headline: "The storm doesn’t get the last word.",
-    sub: "Two minutes a day speaking God’s promises out loud — over anxiety, fear, money, and whatever storm you’re standing in right now.",
-  },
-  b: {
-    headline: "Speak to your storm.",
-    sub: "Jesus didn’t pray about the storm. He spoke to it. Two minutes a day declaring God’s promises over anxiety, fear, money — whatever you’re facing.",
-  },
+/* The hero does one job: say in one sentence what SpeakLife does and what
+   makes it different. Everything below it earns trust. */
+const hero = {
+  headline: "Speak God’s Word out loud. Walk in victory in your mind, health and provision.",
+  sub: "Daily declarations, audio and devotionals to renew your mind in Christ.",
 };
 
 export const metadata: Metadata = {
   title: "SpeakLife — Speak God’s Word Over Every Storm | Christian Declaration App",
   description:
-    "Reject the lie, declare the truth. Two minutes a day speaking God’s promises out loud over anxiety, fear, money and every storm. 4.9 stars from 1,500+ ratings. Free on iPhone.",
+    "Speak God’s Word out loud and walk in victory in your mind, health and provision. Daily declarations, audio and devotionals. 4.9 stars from 1,500+ ratings. Free on iPhone.",
   alternates: { canonical: "https://www.speaklifebibleaffirmations.com" },
 };
-
-/* ── Real App Store reviews. Verbatim, real usernames, real dates. ────────
-   Deliberately NOT included: the two reviews posted from the founder's own
-   accounts (Franchiz.king, King.Franchiz). They are the strongest stories in
-   the corpus, but publishing your own reviews as third-party testimonials is
-   an FTC endorsement-disclosure problem. Retell them as founder story instead.
-   ──────────────────────────────────────────────────────────────────────── */
-const reviews = [
-  {
-    title: "Amazing",
-    body: "This has been life-changing. It gives you affirmations to speak out loud. Also meditations on different things like Psalm 91, anxiety, your identity in Christ. I fully recommend this to anyone who is looking to grow their relationship with Jesus.",
-    author: "Heather L Compton",
-    date: "Aug 22, 2025",
-  },
-  {
-    title: "The best app ever made!",
-    body: "Second to the Bible, this app is my favorite. It brings me such joy and encouragement and every time I’ve read something I just feel lighter, more encouraged and excited what God has in store for my day.",
-    author: "chevonne818",
-    date: "Jun 29",
-  },
-  {
-    title: "Transforming",
-    body: "I love the different episodes about how our words matter. Our words can change the course of our life, good or bad. I just wanted to say thank you for all your encouragement each day.",
-    author: "KathyAnn1434",
-    date: "Mar 1",
-  },
-  {
-    title: "Amazing!!",
-    body: "The scripture says we should renew our mind through the word. This app is the epitome of tech designed to accomplish that purpose. Words can’t express how grateful I am to the creators of this app.",
-    author: "Tripp7777777",
-    date: "May 16",
-  },
-  {
-    title: "Worth the Download!",
-    body: "Everything I’ve read has been rooted in Scripture — my requirement in my recent lifelong commitment to Jesus Christ. I highly recommend getting this app to ensure you are firmly rooted in the Truth.",
-    author: "HippyChick867",
-    date: "Dec 31, 2024",
-  },
-  {
-    title: "Love this glorious App",
-    body: "It beautifully speaks life to my very soul with God’s Holy Word. Thank you from the bottom of my heart.",
-    author: "mama and grandma for Jesus",
-    date: "Feb 17, 2025",
-  },
-];
 
 /* The real category list, read from DeclarationCategory in the iOS app:
    50 life categories plus 62 Bible-book categories. The site had been
@@ -179,11 +123,7 @@ const faqSchema = {
   })),
 };
 
-export default async function Home() {
-  const cookieStore = await cookies();
-  const variant = cookieStore.get("ab-hero")?.value === "b" ? "b" : "a";
-  const hero = heroVariants[variant];
-
+export default function Home() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(appSchema) }} />
@@ -212,9 +152,9 @@ export default async function Home() {
                 <h1
                   className="serif-display animate-fade-up delay-1 mt-6 text-balance text-white"
                   style={{
-                    fontSize: "clamp(2.6rem, 7.5vw, 4.4rem)",
+                    fontSize: "clamp(2.1rem, 5vw, 3.5rem)",
                     fontWeight: 900,
-                    lineHeight: 1.02,
+                    lineHeight: 1.08,
                     letterSpacing: "-0.02em",
                   }}
                 >
@@ -272,6 +212,12 @@ export default async function Home() {
             ))}
           </div>
         </section>
+
+        {/* ═══ REAL REVIEWS ═════════════════════════════════════════════
+            Straight after the hero: the pitch is made, now other believers
+            back it up. Same reviews as the app's onboarding wall.
+            ═════════════════════════════════════════════════════════════ */}
+        <ReviewWall />
 
         {/* ═══ PROBLEM ══════════════════════════════════════════════════
             PAS. This audience is problem-aware — they arrive already anxious,
@@ -511,47 +457,6 @@ export default async function Home() {
             <p className="mt-10 text-center text-sm text-[#1A264D]/40">
               …and a category for all 66 books of the Bible.
             </p>
-          </div>
-        </section>
-
-        {/* ═══ REAL REVIEWS ═════════════════════════════════════════════ */}
-        <section id="reviews" className="hero-water grain relative px-5 py-24 md:py-32">
-          <div className="relative z-10 mx-auto max-w-5xl">
-            <div className="mb-14 text-center">
-              <p className="mb-5 text-xs font-semibold uppercase tracking-[0.2em] text-gold">
-                Straight from the App Store
-              </p>
-              <h2 className="serif-display text-balance text-3xl font-bold leading-tight text-white md:text-5xl">
-                {RATING} stars, and here’s why
-              </h2>
-              <div className="mt-6">
-                <StarRating />
-              </div>
-            </div>
-
-            <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-              {reviews.map((r) => (
-                <figure
-                  key={r.author}
-                  className="card-hover flex flex-col rounded-2xl border border-white/10 bg-white/[0.04] p-7"
-                >
-                  <div className="mb-3 flex gap-0.5 text-gold" aria-label="5 out of 5 stars">
-                    {[0, 1, 2, 3, 4].map((i) => (
-                      <svg key={i} className="h-3.5 w-3.5" viewBox="0 0 20 20" fill="currentColor">
-                        <path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L1.5 7.7l5.9-.9L10 1.5z" />
-                      </svg>
-                    ))}
-                  </div>
-                  <p className="mb-3 font-semibold text-white">{r.title}</p>
-                  <blockquote className="flex-1 text-sm leading-relaxed text-white/60">
-                    {r.body}
-                  </blockquote>
-                  <figcaption className="mt-5 border-t border-white/10 pt-4 text-xs text-white/35">
-                    {r.author} <span className="mx-1.5 opacity-50">·</span> {r.date}
-                  </figcaption>
-                </figure>
-              ))}
-            </div>
           </div>
         </section>
 
