@@ -8,6 +8,7 @@ import AppScreen from "@/components/AppScreen";
 import StickyCTA from "@/components/StickyCTA";
 import DesktopHandoff from "@/components/DesktopHandoff";
 import DeclarationSampler from "@/components/DeclarationSampler";
+import EmailSignup from "@/components/EmailSignup";
 import FAQ from "@/components/FAQ";
 import ReviewWall from "@/components/ReviewWall";
 import { FAQ_ITEMS } from "@/lib/faq";
@@ -460,6 +461,12 @@ export default function Home() {
           </div>
         </section>
 
+        {/* ═══ EMAIL ════════════════════════════════════════════════════
+            For visitors who won't install today. Kept low on the page and
+            off-gold so it never competes with the download button.
+            ═════════════════════════════════════════════════════════════ */}
+        <EmailSignup />
+
         {/* ═══ FAQ ══════════════════════════════════════════════════════ */}
         <section id="faq" className="bg-white px-5 py-24 md:py-32">
           <div className="mx-auto mb-12 max-w-2xl text-center">
@@ -469,10 +476,9 @@ export default function Home() {
           </div>
           <FAQ />
           {/* Privacy is a trust objection; answer it here rather than only in
-              the footer. Wording matches /privacy: the app collects no
-              personal data, so there is nothing to sell. */}
+              the footer. Keep the wording in step with /privacy. */}
           <p className="mx-auto mt-8 max-w-2xl text-center text-sm text-[#1A264D]/60">
-            We don’t collect or sell your personal data.{" "}
+            We never sell your personal data.{" "}
             <Link href="/privacy" className="font-semibold text-[#1A264D] underline underline-offset-4 hover:text-gold">
               Here’s exactly what we store
             </Link>
