@@ -35,7 +35,7 @@ export default function Privacy() {
           {[
             {
               title: "1. Information We Collect",
-              body: "If you give us your email address, in the App or on this website, we store it. In the App we may also store your first name, the area of life you chose to focus on, an account identifier and your App version with it. We also collect analytics about how the App and website are used. You can use the App without giving us your email."
+              body: "If you give us your email address, in the App or on this website, we store it. In the App we may also store your first name, the area of life you chose to focus on, an account identifier and your App version with it. We also collect analytics about how the App and website are used. You can use the App without giving us your email. Messages you send in Bible Chat go to our AI provider, Anthropic, to write the reply. Prayer wall posts are stored with Google Firebase, and support chat messages go through Crisp."
             },
             {
               title: "2. Data Usage",
