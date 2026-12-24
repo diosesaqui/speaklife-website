@@ -59,7 +59,7 @@ export default function Privacy() {
             },
             {
               title: "7. Contact Us",
-              body: "If you have any questions about this Privacy Policy, please contact us at support@speaklife.app."
+              body: "If you have any questions about this Privacy Policy, please contact us at speaklife@diosesaqui.com."
             },
           ].map(section => (
             <div key={section.title} className="mb-8">

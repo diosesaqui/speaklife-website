@@ -79,7 +79,9 @@ export default function EmailSignup() {
             You’re on the list. Keep speaking life.
           </p>
         ) : (
-          <form onSubmit={submit} noValidate className="mx-auto mt-8 max-w-md">
+          // POST only matters if someone submits before the page's script loads:
+          // a plain form would put their address in the page URL.
+          <form method="post" onSubmit={submit} noValidate className="mx-auto mt-8 max-w-md">
             <div className="flex flex-col gap-3 sm:flex-row">
               <label htmlFor="signup-email" className="sr-only">
                 Email address
