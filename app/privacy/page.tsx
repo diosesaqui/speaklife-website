@@ -26,24 +26,24 @@ export default function Privacy() {
         </section>
 
         <section className="py-20 px-6 max-w-3xl mx-auto">
-          <p className="text-gray-400 text-sm mb-10">Last Updated — January 17, 2024</p>
+          <p className="text-gray-400 text-sm mb-10">Last Updated — December 24, 2026</p>
 
           <p className="text-gray-600 leading-relaxed mb-8">
-            Welcome to SpeakLife ("we", "us", "our"). We are committed to protecting your privacy. This Privacy Policy explains how we handle and treat your data when you use SpeakLife: Bible Affirmations ("App").
+            Welcome to SpeakLife ("we", "us", "our"). We are committed to protecting your privacy. This Privacy Policy explains how we handle and treat your data when you use the SpeakLife app ("App") or this website.
           </p>
 
           {[
             {
               title: "1. Information We Collect",
-              body: "As a policy, our App does not collect, store, or process any personal data from our users. We believe in your right to privacy and have designed our App accordingly."
+              body: "If you give us your email address, in the App or on this website, we store it. In the App we may also store your first name, the area of life you chose to focus on, an account identifier and your App version with it. We also collect analytics about how the App and website are used. You can use the App without giving us your email. Messages you send in Bible Chat go to our AI provider, Anthropic, to write the reply. Prayer wall posts are stored with Google Firebase, and support chat messages go through Crisp."
             },
             {
               title: "2. Data Usage",
-              body: "Since we do not collect any personal data, there is no usage of such data."
+              body: "We use your email address to send you declarations, encouragement and news about SpeakLife. Every email has an unsubscribe link. We use analytics to improve the App and website. We never sell your personal data. To have your data deleted, contact us at the address below."
             },
             {
               title: "3. Third-Party Services",
-              body: "Our App does integrate third-party services that may collect information about you to help with marketing conversions. These services have their own privacy policies governing the use of such information."
+              body: "We store email addresses with Google Firebase and send emails through Klaviyo. Our App also integrates third-party services that may collect information about you to help with marketing conversions. These services have their own privacy policies governing the use of such information."
             },
             {
               title: "4. Children's Privacy",
@@ -59,7 +59,7 @@ export default function Privacy() {
             },
             {
               title: "7. Contact Us",
-              body: "If you have any questions about this Privacy Policy, please contact us at support@speaklife.app."
+              body: "If you have any questions about this Privacy Policy, please contact us at speaklife@diosesaqui.com."
             },
           ].map(section => (
             <div key={section.title} className="mb-8">

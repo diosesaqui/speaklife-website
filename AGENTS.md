@@ -49,4 +49,5 @@ Inflated `aggregateRating` in structured data is a Google rich-results violation
 - Above the fold must contain: rating + count, benefit headline, subhead, one CTA, risk-reversal microcopy. Verify the CTA is above the fold at 375px height 667 before shipping hero changes.
 - Fonts are self-hosted in `app/fonts/`. Do not reintroduce a Google Fonts `<link>` — it blocks first paint.
 - The hero does one job: one sentence on what SpeakLife does and what makes it different. The headline A/B test (`proxy.ts`, cookie `ab-hero`) was retired in Dec 2026 when the owner chose this single message.
+- The email form (`components/EmailSignup.tsx`) posts straight from the browser to the iOS app's `collectEmail` function with `source: "website"`, so web and app share one Klaviyo list. Do not proxy it through Vercel: signups are limited per IP. See `docs/EMAIL_COLLECTION.md` in the app repo.
 - Reviews sit directly under the hero and live in `lib/reviews.ts`, which mirrors the iOS app's onboarding wall (`TestimonialWallView.swift`). Add reviews there, never inline on a page.
