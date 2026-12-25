@@ -45,9 +45,11 @@ export default function Footer() {
           search engines. */}
       <div className="mx-auto mt-12 max-w-6xl border-t border-white/5 pt-8">
         <div className="mb-3 text-center text-[10px] font-semibold uppercase tracking-[0.18em] text-white/30 md:text-left">
-          Compare
+          Guides and comparisons
         </div>
         <nav className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-xs tracking-wide md:justify-start">
+          <Link href="/how-to-pray-like-jesus" className="transition-colors hover:text-white/80">How to pray like Jesus</Link>
+          <Link href="/declaring-vs-manifesting" className="transition-colors hover:text-white/80">Declaring vs manifesting</Link>
           <Link href="/speaklife-vs-hallow" className="transition-colors hover:text-white/80">vs Hallow</Link>
           <Link href="/speaklife-vs-abide" className="transition-colors hover:text-white/80">vs Abide</Link>
           <Link href="/speaklife-vs-pray" className="transition-colors hover:text-white/80">vs Pray.com</Link>

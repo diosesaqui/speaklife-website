@@ -103,7 +103,7 @@ export default function Declarations() {
           </div>
 
           <div className="text-sm text-gray-400">
-            See also: <Link href="/best-christian-affirmation-app" className="underline hover:text-[#1A264D]">Best Christian affirmation app</Link> · <Link href="/morning-devotional-app-women" className="underline hover:text-[#1A264D]">Best morning devotional for women</Link> · <Link href="/speaklife-vs-hallow" className="underline hover:text-[#1A264D]">SpeakLife vs Hallow</Link>
+            See also: <Link href="/declaring-vs-manifesting" className="underline hover:text-[#1A264D]">Declaring vs manifesting</Link> · <Link href="/how-to-pray-like-jesus" className="underline hover:text-[#1A264D]">How to pray like Jesus</Link> · <Link href="/best-christian-affirmation-app" className="underline hover:text-[#1A264D]">Best Christian affirmation app</Link> · <Link href="/morning-devotional-app-women" className="underline hover:text-[#1A264D]">Best morning devotional for women</Link> · <Link href="/speaklife-vs-hallow" className="underline hover:text-[#1A264D]">SpeakLife vs Hallow</Link>
           </div>
         </section>
 

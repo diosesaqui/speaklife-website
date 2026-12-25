@@ -98,7 +98,7 @@ export default function AnxietyApp() {
           </p>
 
           <div className="text-sm text-gray-400">
-            See also: <Link href="/declarations" className="underline hover:text-[#1A264D]">What are Christian declarations?</Link> · <Link href="/best-christian-affirmation-app" className="underline hover:text-[#1A264D]">Best Christian affirmation app</Link> · <Link href="/scripture-declarations-for-confidence" className="underline hover:text-[#1A264D]">Declarations for confidence</Link>
+            See also: <Link href="/how-to-pray-like-jesus" className="underline hover:text-[#1A264D]">How to pray like Jesus in a storm</Link> · <Link href="/declarations" className="underline hover:text-[#1A264D]">What are Christian declarations?</Link> · <Link href="/best-christian-affirmation-app" className="underline hover:text-[#1A264D]">Best Christian affirmation app</Link> · <Link href="/scripture-declarations-for-confidence" className="underline hover:text-[#1A264D]">Declarations for confidence</Link>
           </div>
         </section>
 
