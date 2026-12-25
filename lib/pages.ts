@@ -8,6 +8,8 @@
  */
 export const PAGES: { path: string; updated: string }[] = [
   { path: "/", updated: "2026-12-25" },
+  { path: "/how-to-pray-like-jesus", updated: "2026-12-25" },
+  { path: "/declaring-vs-manifesting", updated: "2026-12-25" },
   { path: "/declarations", updated: "2026-12-25" },
   { path: "/best-christian-affirmation-app", updated: "2026-12-25" },
   { path: "/christian-app-for-anxiety", updated: "2026-12-25" },
