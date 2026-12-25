@@ -1,17 +1,18 @@
 import type { Metadata } from "next";
 import ComparisonPage, { type ComparisonData } from "@/components/ComparisonPage";
+import { pageMetadata } from "@/lib/seo";
 
 /* Pray.com figures verified against its App Store listing on 2026-08-11:
    4.8 stars / 193,000 ratings, published by Pray, Inc., subtitle "Christian
    Meditation & Sleep". Its IAP tiers span $1.99–$109.99 and don't map cleanly
    to a single monthly/annual pair, so the table says so rather than guessing. */
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "SpeakLife vs Pray.com: Which Christian App Is Right for You? (2026)",
   description:
     "SpeakLife vs Pray.com — honest comparison. Spoken Scripture declarations vs daily prayer, bedtime Bible stories and sleep audio. Features, pricing and who each suits.",
-  alternates: { canonical: "https://www.speaklifebibleaffirmations.com/speaklife-vs-pray" },
-};
+  path: "/speaklife-vs-pray",
+});
 
 const faqSchema = {
   "@context": "https://schema.org",

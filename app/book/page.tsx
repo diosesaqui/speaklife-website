@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import DownloadButton from "@/components/DownloadButton";
+import { pageMetadata } from "@/lib/seo";
 
 // Only the title and link are confirmed. Do not add a price, page count,
 // rating or blurb here without checking the Apple Books listing first.
@@ -9,12 +10,12 @@ const BOOK_TITLE = "100 Days of Power Declarations";
 const BOOK_URL =
   "https://books.apple.com/us/book/100-days-of-power-declarations/id1616288315";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: `${BOOK_TITLE} | The SpeakLife Book`,
   description:
     "100 days of speaking God's Word out loud over your life. The book from the founder of SpeakLife, on Apple Books.",
-  alternates: { canonical: "/book" },
-};
+  path: "/book",
+});
 
 const schema = {
   "@context": "https://schema.org",

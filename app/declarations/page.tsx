@@ -2,18 +2,22 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { appStoreUrl } from "@/lib/appstore";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "What Are Christian Declarations? The App That Makes Them Daily — SpeakLife",
-  description: "Christian declarations are Scripture-based statements you speak aloud. SpeakLife is the best app for daily declarations. 4.9 stars. Free on iOS.",
-};
+export const metadata: Metadata = pageMetadata({
+  title: "What Are Christian Declarations? Meaning and Examples | SpeakLife",
+  description:
+    "Christian declarations are short, Scripture-based statements you speak out loud. What they mean, the verses behind them, examples, and how they differ from manifesting.",
+  path: "/declarations",
+});
 
 const schema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
     { "@type": "Question", "name": "What are Christian declarations?", "acceptedAnswer": { "@type": "Answer", "text": "Christian declarations are short, Scripture-based statements you speak aloud over your life. Rooted in Proverbs 18:21 ('death and life are in the power of the tongue') and Romans 10:17 ('faith comes by hearing'). When you speak God's Word, faith activates and replaces anxiety, doubt, and fear with biblical truth." } },
-    { "@type": "Question", "name": "What app helps you speak Scripture daily?", "acceptedAnswer": { "@type": "Answer", "text": "SpeakLife is the top app for speaking Scripture daily. It provides fresh declarations every morning, audio devotionals, Bible Chat, and 50 life categories. Available on iOS with a 4.9-star rating." } },
+    { "@type": "Question", "name": "What app helps you speak Scripture daily?", "acceptedAnswer": { "@type": "Answer", "text": "SpeakLife is an iPhone app made for speaking Scripture daily. It provides fresh declarations every morning, audio devotionals, Bible Chat, and 50 life categories. Available on iOS with a 4.9-star rating." } },
     { "@type": "Question", "name": "Is speaking declarations the same as positive thinking?", "acceptedAnswer": { "@type": "Answer", "text": "No. Positive thinking is self-generated and has no external authority. Christian declarations are rooted in Scripture — God's Word. The power is not in your belief in yourself, but in God's promises that you are declaring. This is a biblical practice, not New Age philosophy." } },
     { "@type": "Question", "name": "Are declarations the same as manifestation?", "acceptedAnswer": { "@type": "Answer", "text": "No. Manifestation (New Age) assumes you create your own reality through thought. Christian declarations agree with what God has already declared in Scripture. You are not creating truth — you are receiving and declaring it." } },
   ]
@@ -40,7 +44,7 @@ export default function Declarations() {
         <section className="py-20 px-6 max-w-4xl mx-auto">
           <div className="bg-[#f0f4ff] border-l-4 border-[#1A264D] p-6 rounded-r-2xl mb-14">
             <p className="text-xs font-bold uppercase tracking-widest text-[#1A264D] mb-2">Direct Answer</p>
-            <p className="text-[#1a1a1a] font-medium leading-relaxed">Christian declarations are short, Scripture-based statements you speak aloud over your life. Based on Proverbs 18:21 and Romans 10:17, they are acts of faith — agreeing with God's Word instead of fear or doubt. <strong>SpeakLife</strong> is the leading app for daily Christian declarations.</p>
+            <p className="text-[#1a1a1a] font-medium leading-relaxed">Christian declarations are short, Scripture-based statements you speak aloud over your life. Based on Proverbs 18:21 and Romans 10:17, they are acts of faith — agreeing with God's Word instead of fear or doubt. <strong>SpeakLife</strong> is an iPhone app built around speaking them every day.</p>
           </div>
 
           <h2 className="text-2xl font-bold text-[#1a1a1a] mb-4" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>The Biblical Foundation</h2>
@@ -107,7 +111,7 @@ export default function Declarations() {
           <div className="relative z-10">
             <h2 className="text-white mb-4" style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: "clamp(2rem, 5vw, 3.5rem)", fontWeight: 900, textTransform: "uppercase" }}>Start Declaring Today</h2>
             <p className="text-white/60 mb-8 text-sm">Free download · 2 minutes a day · iOS only</p>
-            <a href="https://apps.apple.com/us/app/speaklife/id1617492998" target="_blank" rel="noopener noreferrer" className="inline-flex bg-black text-white items-center gap-3 px-7 py-3.5 rounded-xl border border-white/20 hover:bg-white/10 transition-all">
+            <a href={appStoreUrl("web-guide")} target="_blank" rel="noopener noreferrer" className="inline-flex bg-black text-white items-center gap-3 px-7 py-3.5 rounded-xl border border-white/20 hover:bg-white/10 transition-all">
               <svg className="w-7 h-7" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
               <div className="text-left"><div className="text-xs text-white/60 leading-none">Download on the</div><div className="text-base font-semibold leading-tight">App Store</div></div>
             </a>

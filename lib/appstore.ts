@@ -27,7 +27,11 @@ export type CtaPosition =
   | "web-final"
   | "web-qr"
   | "web-banner"
-  | "web-nav";
+  | "web-nav"
+  | "web-guide"
+  | "web-compare"
+  | "web-faq"
+  | "web-features";
 
 export function appStoreUrl(ct: CtaPosition): string {
   const params = new URLSearchParams();

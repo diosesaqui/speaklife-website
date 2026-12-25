@@ -1,11 +1,15 @@
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { appStoreUrl } from "@/lib/appstore";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Features — SpeakLife | Christian Declaration App",
-  description: "Everything in SpeakLife — Daily Burst 7-day plans, Bible Chat, 50 life categories, audio devotionals, streaks, the Warrior Room, your personal library, custom declarations, widgets and reminders.",
-};
+  description:
+    "Everything in SpeakLife — Daily Burst 7-day plans, Bible Chat, 50 life categories, audio devotionals, streaks, the Warrior Room, your personal library, custom declarations, widgets and reminders.",
+  path: "/features",
+});
 
 /* Rewritten against the shipped app. The old list predated Bible Chat, the
    Daily Burst, streaks and widgets, and it claimed 6 categories when the app
@@ -138,7 +142,7 @@ export default function Features() {
             </h2>
             <p className="text-white/60 mb-10 text-sm leading-relaxed">Experience all of this for yourself. Download SpeakLife free.</p>
             <a
-              href="https://apps.apple.com/us/app/speaklife/id1617492998"
+              href={appStoreUrl("web-features")}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex bg-black text-white items-center gap-3 px-7 py-3.5 rounded-xl border border-white/20 hover:bg-white/10 transition-all"
