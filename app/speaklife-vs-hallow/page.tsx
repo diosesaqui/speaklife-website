@@ -2,11 +2,16 @@ import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CompareCards from "@/components/CompareCards";
+import RelatedLinks from "@/components/RelatedLinks";
+import { appStoreUrl } from "@/lib/appstore";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "SpeakLife vs Hallow: Which Christian App Is Right for You? (2026)",
-  description: "SpeakLife vs Hallow — honest comparison. Declarations vs prayer/meditation. Which one fits your faith practice? Full breakdown inside.",
-};
+  description:
+    "SpeakLife vs Hallow — honest comparison. Declarations vs prayer/meditation. Which one fits your faith practice? Full breakdown inside.",
+  path: "/speaklife-vs-hallow",
+});
 
 const rows = [
   ["Core practice", "Scripture declarations (you speak)", "Guided prayer & meditation"],
@@ -24,7 +29,7 @@ const rows = [
   ["Monthly price", "$12/mo", "$10/mo"],
   ["Annual price", "$49/yr ✅ cheaper", "$70/yr"],
   ["Free trial", "✅ 3-day", "✅ 7-day"],
-  ["App Store rating", "⭐ 4.9 (2,100+)", "⭐ 4.9 (372,000)"],
+  ["App Store rating", "⭐ 4.9 (2,100+)", "⭐ 4.9 (395,000)"],
   ["Platform", "iOS", "iOS & Android"],
 ];
 
@@ -118,13 +123,21 @@ export default function VsHallow() {
               <h3 className="text-xl font-bold text-[#1A264D] mb-3">Can You Use Both?</h3>
               <p className="text-gray-600">Absolutely. Many Christians use SpeakLife for 3-minute morning declarations and Hallow for evening prayer or sleep. They're complementary — different moments, different practices.</p>
             </div>
+
+            <RelatedLinks
+              links={[
+                { href: "/declarations", label: "What Christian declarations are" },
+                { href: "/speaklife-vs-abide", label: "SpeakLife vs Abide" },
+                { href: "/best-christian-affirmation-app", label: "Christian affirmation apps compared" },
+              ]}
+            />
           </div>
         </section>
 
         <section className="py-20 px-6 bg-[#1A264D] text-center">
           <h2 className="text-3xl font-black text-white mb-4">Try SpeakLife Free</h2>
           <p className="text-white/70 mb-8">3-day free trial. $21/yr cheaper than Hallow.</p>
-          <a href="https://apps.apple.com/us/app/speaklife/id1617492998" className="bg-[#c9a84c] text-[#1A264D] font-black text-lg px-10 py-4 rounded-full hover:bg-[#e8c96a] transition-all">
+          <a href={appStoreUrl("web-compare")} className="bg-[#c9a84c] text-[#1A264D] font-black text-lg px-10 py-4 rounded-full hover:bg-[#e8c96a] transition-all">
             Download Free on iOS →
           </a>
         </section>

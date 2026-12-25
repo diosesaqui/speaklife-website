@@ -13,7 +13,8 @@ import FAQ from "@/components/FAQ";
 import ReviewWall from "@/components/ReviewWall";
 import { FAQ_ITEMS } from "@/lib/faq";
 import PageAnalytics from "@/components/PageAnalytics";
-import { APP_ID, APP_SLUG, RATING, RATING_COUNT } from "@/lib/appstore";
+import { APP_ID, APP_SLUG, RATING } from "@/lib/appstore";
+import { pageMetadata, SITE_NAME, SITE_URL, SOCIAL_PROFILES } from "@/lib/seo";
 
 /* The hero does one job: say in one sentence what SpeakLife does and what
    makes it different. Everything below it earns trust. */
@@ -22,12 +23,15 @@ const hero = {
   sub: "Daily declarations, audio and devotionals to renew your mind in Christ.",
 };
 
-export const metadata: Metadata = {
-  title: "SpeakLife — Speak God’s Word Over Every Storm | Christian Declaration App",
+export const metadata: Metadata = pageMetadata({
+  title: "SpeakLife: Speak God’s Word Daily | Christian Declaration App",
   description:
     "Speak God’s Word out loud and walk in victory in your mind, health and provision. Daily declarations, audio and devotionals. 4.9 stars from 2,100+ ratings. Free on iPhone.",
-  alternates: { canonical: "https://www.speaklifebibleaffirmations.com" },
-};
+  path: "/",
+  shareTitle: "Speak God’s Word out loud. Walk in victory.",
+  shareDescription:
+    "Daily declarations, audio and devotionals to renew your mind in Christ. 4.9 stars from 2,100+ ratings on the App Store.",
+});
 
 /* The real category list, read from DeclarationCategory in the iOS app:
    50 life categories plus 62 Bible-book categories. The site had been
@@ -79,39 +83,46 @@ const rhythm = [
   },
 ];
 
-/* ── Structured data. Numbers match the App Store exactly. ───────────────
-   The previous build shipped reviewCount 2400 and a $10/mo · $50/yr price
-   that were both wrong. Inflated aggregateRating is a Google rich-results
-   violation and can get your snippets suppressed.
+/* ── Structured data ──────────────────────────────────────────────────────
+   No aggregateRating on purpose. Our rating is collected by the App Store, and
+   Google's review snippet rules say not to aggregate ratings from other
+   websites. The rating still shows on the page, which is fine.
+   https://developers.google.com/search/docs/appearance/structured-data/review-snippet
    ─────────────────────────────────────────────────────────────────────── */
 const appSchema = {
   "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
+  "@type": "MobileApplication",
   name: "SpeakLife: Pray Like Jesus",
   operatingSystem: "iOS 17.0 or later",
-  // App Store primary genre is Health & Fitness; HealthApplication is the
-  // schema.org/Google value for it ("HealthFitnessApplication" is not valid).
-  applicationCategory: "HealthApplication",
+  // Matches the App Store category (Reference, checked 2026-12-25).
+  applicationCategory: "ReferenceApplication",
   offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: RATING,
-    ratingCount: String(RATING_COUNT),
-    bestRating: "5",
-    worstRating: "1",
-  },
   description:
-    "SpeakLife is a Christian iOS app built on one mechanic — reject the lie, declare the truth (2 Corinthians 10:5). Speak Scripture-based declarations out loud over anxiety, fear, provision, healing, identity and purpose.",
+    "SpeakLife is a Christian iOS app built on one mechanic: reject the lie, declare the truth (2 Corinthians 10:5). Speak Scripture-based declarations out loud over anxiety, fear, provision, healing, identity and purpose.",
   url: `https://apps.apple.com/us/app/${APP_SLUG}/id${APP_ID}`,
-  publisher: { "@type": "Organization", name: "DIOSESTAAQUI LLC" },
+  publisher: { "@id": `${SITE_URL}/#organization` },
 };
 
 const orgSchema = {
   "@context": "https://schema.org",
   "@type": "Organization",
-  name: "SpeakLife",
-  url: "https://www.speaklifebibleaffirmations.com",
-  sameAs: [`https://apps.apple.com/us/app/${APP_SLUG}/id${APP_ID}`],
+  "@id": `${SITE_URL}/#organization`,
+  name: SITE_NAME,
+  legalName: "DiosEstaAqui LLC",
+  url: `${SITE_URL}/`,
+  logo: `${SITE_URL}/logo.png`,
+  sameAs: [`https://apps.apple.com/us/app/${APP_SLUG}/id${APP_ID}`, ...SOCIAL_PROFILES],
+};
+
+/* Google was showing "speaklifebibleaffirmations.com" as the site name. This
+   is the markup it reads first when it picks one. Homepage only.
+   https://developers.google.com/search/docs/appearance/site-names */
+const siteSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: SITE_NAME,
+  alternateName: ["SpeakLife: Pray Like Jesus", "SpeakLife App", "speaklifebibleaffirmations.com"],
+  url: `${SITE_URL}/`,
 };
 
 const faqSchema = {
@@ -129,6 +140,7 @@ export default function Home() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(appSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(orgSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(siteSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
       <PageAnalytics />

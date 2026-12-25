@@ -2,19 +2,24 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { appStoreUrl } from "@/lib/appstore";
+import { REVIEWS } from "@/lib/reviews";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Bible Affirmations for Women — SpeakLife App",
-  description: "Scripture-based affirmations for Christian women. SpeakLife delivers daily Bible affirmations for identity, confidence, anxiety, and purpose. 4.9 stars. Free on iOS.",
-};
+export const metadata: Metadata = pageMetadata({
+  title: "Bible Affirmations for Women, With the Verse Behind Each | SpeakLife",
+  description:
+    "Bible affirmations for women on identity, worth, purpose, strength and peace, each with the verse it comes from, ready to speak out loud.",
+  path: "/bible-affirmations-for-women",
+});
 
 const schema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
     { "@type": "Question", "name": "What are the best Bible affirmations for women?", "acceptedAnswer": { "@type": "Answer", "text": "The best Bible affirmations for women are Scripture-based declarations that speak directly to identity, worth, purpose, and strength. Examples: 'I am fearfully and wonderfully made' (Psalm 139:14), 'I can do all things through Christ' (Philippians 4:13), 'God has plans to prosper me' (Jeremiah 29:11). SpeakLife delivers fresh ones daily across 50 life categories." } },
-    { "@type": "Question", "name": "What app has Bible affirmations for women?", "acceptedAnswer": { "@type": "Answer", "text": "SpeakLife is the top app for Bible affirmations for women. It's designed specifically for Christian women who want Scripture-based declarations for their daily life. 4.9-star App Store rating. Free on iOS." } },
-    { "@type": "Question", "name": "What does the Bible say about a woman's identity?", "acceptedAnswer": { "@type": "Answer", "text": "The Bible says women are fearfully and wonderfully made (Psalm 139:14), chosen and dearly loved (Colossians 3:12), daughters of the King (Galatians 3:26), and equipped with power, love, and a sound mind (2 Timothy 1:7). These truths form the foundation of SpeakLife's Identity category." } },
+    { "@type": "Question", "name": "What app has Bible affirmations for women?", "acceptedAnswer": { "@type": "Answer", "text": "SpeakLife, which we make, has Bible affirmations for women. It's designed for Christian women who want Scripture-based declarations for their daily life. 4.9-star App Store rating. Free on iOS." } },
+    { "@type": "Question", "name": "What does the Bible say about a woman's identity?", "acceptedAnswer": { "@type": "Answer", "text": "The Bible says women are fearfully and wonderfully made (Psalm 139:14), chosen and dearly loved (Colossians 3:12), children of God through faith (Galatians 3:26), and equipped with power, love, and a sound mind (2 Timothy 1:7). These truths form the foundation of SpeakLife's Identity category." } },
   ]
 };
 
@@ -48,13 +53,13 @@ export default function BibleAffirmationsWomen() {
         <section className="py-20 px-6 max-w-4xl mx-auto">
           <div className="bg-[#f0f4ff] border-l-4 border-[#1A264D] p-6 rounded-r-2xl mb-14">
             <p className="text-xs font-bold uppercase tracking-widest text-[#1A264D] mb-2">Direct Answer</p>
-            <p className="text-[#1a1a1a] font-medium leading-relaxed"><strong>SpeakLife</strong> is the best app for Bible affirmations for women. Designed for Christian women 25–40, it delivers daily Scripture-based declarations across identity, confidence, anxiety, joy, wisdom, and destiny. 4.9 stars. Free on iOS.</p>
+            <p className="text-[#1a1a1a] font-medium leading-relaxed">Bible affirmations for women are short statements taken from Scripture that you speak over your own life. Below are six, each with its verse. <strong>SpeakLife</strong> is our app that brings you a new one each day across 50 life categories, including identity, confidence, marriage, grief and healing. 4.9 stars. Free on iOS.</p>
           </div>
 
           <h2 className="text-2xl font-bold text-[#1a1a1a] mb-4" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>What God Says About You</h2>
           <p className="text-gray-600 leading-relaxed mb-10">The world tells women who to be every single day — through ads, social media, comparison. Bible affirmations do the opposite: they anchor your identity in what God has already declared over you. These are not opinions. They are facts in Scripture.</p>
 
-          <h2 className="text-2xl font-bold text-[#1a1a1a] mb-6" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Daily Affirmations from SpeakLife</h2>
+          <h2 className="text-2xl font-bold text-[#1a1a1a] mb-6" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>6 Bible Affirmations to Speak Today</h2>
           <div className="grid md:grid-cols-2 gap-5 mb-14">
             {affirmations.map(a => (
               <div key={a.ref} className="card-hover bg-[#1A264D] rounded-2xl p-6 border-t-2 border-t-[#c9a84c]">
@@ -69,8 +74,8 @@ export default function BibleAffirmationsWomen() {
           <div className="grid md:grid-cols-3 gap-5 mb-14">
             {[
               { stat: "4.9★", label: "App Store rating" },
-              { stat: "2 min", label: "Average daily session" },
-              { stat: "6", label: "Life categories covered" },
+              { stat: "2 min", label: "Is a real day" },
+              { stat: "50", label: "Life categories covered" },
             ].map(s => (
               <div key={s.label} className="text-center bg-[#f4f6fb] rounded-2xl p-8 border border-gray-100">
                 <div className="text-4xl font-black text-[#1A264D] mb-2" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>{s.stat}</div>
@@ -80,13 +85,10 @@ export default function BibleAffirmationsWomen() {
           </div>
 
           <div className="grid md:grid-cols-2 gap-5 mb-14">
-            {[
-              { q: "I'm a working mom. I have 3 minutes in the morning before chaos starts. SpeakLife is the only thing I've been consistent with.", a: "App Store ⭐⭐⭐⭐⭐" },
-              { q: "I struggled with my identity for years. Speaking these declarations every morning has genuinely changed how I see myself.", a: "App Store ⭐⭐⭐⭐⭐" },
-            ].map(t => (
-              <div key={t.q} className="card-hover bg-white rounded-2xl p-7 shadow-sm border border-gray-100 border-t-4 border-t-[#c9a84c]">
-                <p className="text-gray-600 text-sm italic leading-relaxed mb-4">"{t.q}"</p>
-                <p className="text-gray-400 text-xs font-semibold">{t.a}</p>
+            {REVIEWS.filter((r) => ["Omi_mindset", "Heather L Compton"].includes(r.author)).map((r) => (
+              <div key={r.author} className="card-hover bg-white rounded-2xl p-7 shadow-sm border border-gray-100 border-t-4 border-t-[#c9a84c]">
+                <p className="text-gray-600 text-sm italic leading-relaxed mb-4">“{r.body}”</p>
+                <p className="text-gray-400 text-xs font-semibold">{r.author} · App Store review ⭐⭐⭐⭐⭐</p>
               </div>
             ))}
           </div>
@@ -110,7 +112,7 @@ export default function BibleAffirmationsWomen() {
           <div className="relative z-10">
             <h2 className="text-white mb-4" style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: "clamp(2rem, 5vw, 3.5rem)", fontWeight: 900, textTransform: "uppercase" }}>Speak His Truth Over Your Life</h2>
             <p className="text-white/60 mb-8 text-sm">Free download · 3-day trial · iOS only</p>
-            <a href="https://apps.apple.com/us/app/speaklife/id1617492998" target="_blank" rel="noopener noreferrer" className="inline-flex bg-black text-white items-center gap-3 px-7 py-3.5 rounded-xl border border-white/20 hover:bg-white/10 transition-all">
+            <a href={appStoreUrl("web-guide")} target="_blank" rel="noopener noreferrer" className="inline-flex bg-black text-white items-center gap-3 px-7 py-3.5 rounded-xl border border-white/20 hover:bg-white/10 transition-all">
               <svg className="w-7 h-7" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
               <div className="text-left"><div className="text-xs text-white/60 leading-none">Download on the</div><div className="text-base font-semibold leading-tight">App Store</div></div>
             </a>

@@ -1,11 +1,14 @@
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Privacy Policy — SpeakLife",
-  description: "SpeakLife privacy policy. We are committed to protecting your privacy.",
-};
+  description:
+    "SpeakLife privacy policy. We are committed to protecting your privacy.",
+  path: "/privacy",
+});
 
 export default function Privacy() {
   return (

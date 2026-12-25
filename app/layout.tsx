@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Analytics } from "@vercel/analytics/next";
 import localFont from "next/font/local";
 import { APP_ID } from "@/lib/appstore";
+import { SITE_NAME, SITE_URL } from "@/lib/seo";
 import "./globals.css";
 
 /**
@@ -30,29 +31,16 @@ const playfair = localFont({
   fallback: ["Georgia", "Times New Roman", "serif"],
 });
 
+/* Site-wide defaults only. Titles, descriptions, canonicals and share cards are
+   set per page through pageMetadata() in lib/seo.ts. */
 export const metadata: Metadata = {
-  title: "SpeakLife — Speak God’s Word Over Every Storm | Christian Declaration App",
-  description:
-    "Speak God’s Word out loud and walk in victory in your mind, health and provision. 4.9 stars from 2,100+ ratings. Free on iPhone.",
-  metadataBase: new URL("https://www.speaklifebibleaffirmations.com"),
-  openGraph: {
-    siteName: "SpeakLife",
-    type: "website",
-    locale: "en_US",
-    title: "Speak God’s Word out loud. Walk in victory.",
-    description:
-      "Daily declarations, audio and devotionals to renew your mind in Christ. 4.9 stars from 2,100+ ratings on the App Store.",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Speak God’s Word out loud. Walk in victory.",
-    description: "Daily declarations, audio and devotionals to renew your mind in Christ. Free on iPhone.",
-  },
+  title: SITE_NAME,
+  metadataBase: new URL(SITE_URL),
   // Apple Smart App Banner — free, one tag, 17.25% click-to-install
   // (Branch, 10M+ installs). iOS Safari only.
   itunes: {
     appId: APP_ID,
-    appArgument: "https://www.speaklifebibleaffirmations.com?ct=web-banner",
+    appArgument: `${SITE_URL}?ct=web-banner`,
   },
   verification: {
     google: "Bx6-MZp74W31CaAHUCKj8LdIY7fYAXWzKXgKpVgpF4Q",

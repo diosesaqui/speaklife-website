@@ -2,6 +2,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import DownloadButton from "@/components/DownloadButton";
 import CompareCards from "@/components/CompareCards";
+import RelatedLinks from "@/components/RelatedLinks";
 
 /**
  * Shared layout for the /speaklife-vs-* comparison pages.
@@ -134,6 +135,14 @@ export default function ComparisonPage({ data }: { data: ComparisonData }) {
               <h3 className="mb-3 text-xl font-bold text-[#1A264D]">{data.bothHeading}</h3>
               <p className="text-gray-600">{data.bothBody}</p>
             </div>
+
+            <RelatedLinks
+              links={[
+                { href: "/declarations", label: "What Christian declarations are" },
+                { href: "/christian-app-for-anxiety", label: "Scripture to speak over anxiety" },
+                { href: "/best-christian-affirmation-app", label: "Christian affirmation apps compared" },
+              ]}
+            />
           </div>
         </section>
 

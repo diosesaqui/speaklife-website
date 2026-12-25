@@ -1,17 +1,18 @@
 import type { Metadata } from "next";
 import ComparisonPage, { type ComparisonData } from "@/components/ComparisonPage";
+import { pageMetadata } from "@/lib/seo";
 
 /* Abide figures verified on 2026-08-11 against its App Store listing (4.9
    stars / 122,000 ratings, published by Guideposts) and Abide's own help
    centre for pricing ($9.99/mo, $39.99/yr). The site previously published
    $60/yr and 4.7 stars — both wrong. */
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "SpeakLife vs Abide: Which Christian App Is Right for You? (2026)",
   description:
     "SpeakLife vs Abide — honest comparison. Spoken Scripture declarations vs guided Christian meditation and Bible sleep stories. Prices, features and who each one suits.",
-  alternates: { canonical: "https://www.speaklifebibleaffirmations.com/speaklife-vs-abide" },
-};
+  path: "/speaklife-vs-abide",
+});
 
 const faqSchema = {
   "@context": "https://schema.org",

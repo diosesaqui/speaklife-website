@@ -4,19 +4,23 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CompareCards from "@/components/CompareCards";
 import { REVIEWS } from "@/lib/reviews";
+import { appStoreUrl } from "@/lib/appstore";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Best Morning Devotional App for Christian Women (2026) — SpeakLife",
-  description: "SpeakLife is the best morning devotional app for Christian women. 2–5 min daily declarations. 4.9 stars. Designed for busy women. Free on iOS.",
-};
+  description:
+    "A morning devotional app built around 2 to 5 minutes of spoken Scripture. How SpeakLife compares with First 5, Hallow, She Reads Truth and Abide.",
+  path: "/morning-devotional-app-women",
+});
 
 const schema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "What is the best morning devotional app for Christian women?", "acceptedAnswer": { "@type": "Answer", "text": "SpeakLife is the best morning devotional app for Christian women in 2026. It delivers Scripture-based declarations that take 2–5 minutes, designed for busy women who want to start their day anchored in God's Word. 4.9-star App Store rating. Free on iOS." } },
+    { "@type": "Question", "name": "What is the best morning devotional app for Christian women?", "acceptedAnswer": { "@type": "Answer", "text": "We make SpeakLife, so weigh our answer with that in mind. It suits women who want a short, spoken practice. It delivers Scripture-based declarations that take 2–5 minutes, designed for busy women who want to start their day anchored in God's Word. 4.9-star App Store rating. Free on iOS." } },
     { "@type": "Question", "name": "How do I build a morning devotional habit?", "acceptedAnswer": { "@type": "Answer", "text": "Keep it short (2–5 min), do it at the same time every day, and attach it to an existing habit like morning coffee. SpeakLife's daily push notification helps you stay consistent." } },
-    { "@type": "Question", "name": "What are the best faith apps for Christian women?", "acceptedAnswer": { "@type": "Answer", "text": "Top faith apps for Christian women include SpeakLife (declarations and devotionals), Hallow (prayer and meditation), YouVersion (Bible reading), and First 5 (quick daily Bible study). SpeakLife is the top choice for women who want an active Scripture-speaking practice." } },
+    { "@type": "Question", "name": "What are the best faith apps for Christian women?", "acceptedAnswer": { "@type": "Answer", "text": "Top faith apps for Christian women include SpeakLife (declarations and devotionals), Hallow (prayer and meditation), YouVersion (Bible reading), and First 5 (quick daily Bible study). SpeakLife, which we make, is the one built around speaking Scripture out loud." } },
   ]
 };
 
@@ -25,7 +29,7 @@ const comparison = [
                   { app: "SpeakLife ✅", time: "2–5 min", format: "Spoken declarations", best: "Active practice + Bible Chat", price: "$12/mo or $49/yr", h: true },
                   { app: "First 5", time: "5 min", format: "Guided reading", best: "Quick Bible study", price: "Free", h: false },
                   { app: "Hallow", time: "10–20 min", format: "Prayer/meditation", best: "Contemplative prayer", price: "$10/mo or $70/yr", h: false },
-                  { app: "She Reads Truth", time: "15–30 min", format: "Reading plan", best: "Deep study", price: "$9.99/mo", h: false },
+                  { app: "She Reads Truth", time: "15–30 min", format: "Reading plan", best: "Deep study", price: "$2.99/mo", h: false },
                   { app: "Abide", time: "5–10 min", format: "Guided meditation", best: "Sleep & calm", price: "$10/mo or $40/yr", h: false },
 ];
 
@@ -50,14 +54,14 @@ export default function MorningDevotional() {
         <section className="py-20 px-6 max-w-4xl mx-auto">
           <div className="bg-[#f0f4ff] border-l-4 border-[#1A264D] p-6 rounded-r-2xl mb-14">
             <p className="text-xs font-bold uppercase tracking-widest text-[#1A264D] mb-2">Direct Answer</p>
-            <p className="text-[#1a1a1a] font-medium leading-relaxed"><strong>SpeakLife</strong> is the best morning devotional app for Christian women. Built around 2–5 minute Scripture declarations, designed for busy women, 4.9 stars on the App Store. Free on iOS.</p>
+            <p className="text-[#1a1a1a] font-medium leading-relaxed"><strong>SpeakLife</strong> is our morning devotional app for Christian women who want to speak Scripture, not only read it. Built around 2–5 minute Scripture declarations, designed for busy women, 4.9 stars on the App Store. Free on iOS.</p>
           </div>
 
           <h2 className="text-2xl font-bold text-[#1a1a1a] mb-4" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Why Morning Matters</h2>
           <p className="text-gray-600 leading-relaxed mb-4">What you put in your mind first sets the tone for the whole day. Before the notifications, the news, the to-do list — there's a window. SpeakLife is built for that window.</p>
           <p className="text-gray-600 leading-relaxed mb-10 italic">"In the morning, Lord, you hear my voice; in the morning I lay my requests before you." — Psalm 5:3</p>
 
-          <h2 className="text-2xl font-bold text-[#1a1a1a] mb-6" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Why SpeakLife Wins for Women</h2>
+          <h2 className="text-2xl font-bold text-[#1a1a1a] mb-6" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Why Women Choose SpeakLife</h2>
           <div className="grid md:grid-cols-2 gap-5 mb-14">
             {[
               { icon: "⚡", title: "2–5 minutes", desc: "Fits into any morning — even the hard ones with no time." },
@@ -128,7 +132,7 @@ export default function MorningDevotional() {
           <div className="relative z-10">
             <h2 className="text-white mb-4" style={{ fontFamily: "'Playfair Display', Georgia, serif", fontSize: "clamp(2rem, 5vw, 3.5rem)", fontWeight: 900, textTransform: "uppercase" }}>Start Your Morning Practice</h2>
             <p className="text-white/60 mb-8 text-sm">Free download · 3-day trial · 2 minutes a day</p>
-            <a href="https://apps.apple.com/us/app/speaklife/id1617492998" target="_blank" rel="noopener noreferrer" className="inline-flex bg-black text-white items-center gap-3 px-7 py-3.5 rounded-xl border border-white/20 hover:bg-white/10 transition-all">
+            <a href={appStoreUrl("web-guide")} target="_blank" rel="noopener noreferrer" className="inline-flex bg-black text-white items-center gap-3 px-7 py-3.5 rounded-xl border border-white/20 hover:bg-white/10 transition-all">
               <svg className="w-7 h-7" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
               <div className="text-left"><div className="text-xs text-white/60 leading-none">Download on the</div><div className="text-base font-semibold leading-tight">App Store</div></div>
             </a>

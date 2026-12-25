@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ComparisonPage, { type ComparisonData } from "@/components/ComparisonPage";
+import { pageMetadata } from "@/lib/seo";
 
 /* Haven — Bible Chat figures verified against its App Store listing on
    2026-08-11: 4.9 stars / 146,000 ratings, published by E12 Holdings,
@@ -7,12 +8,12 @@ import ComparisonPage, { type ComparisonData } from "@/components/ComparisonPage
    and aren't labelled monthly vs annual on the listing, so the table states
    the range rather than inventing a monthly price. */
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "SpeakLife vs Haven: Which Christian App Is Right for You? (2026)",
   description:
     "SpeakLife vs Haven (Bible Chat) — honest comparison. Both have AI Scripture chat and streaks. The difference is whether you study the Word or speak it. Features and pricing.",
-  alternates: { canonical: "https://www.speaklifebibleaffirmations.com/speaklife-vs-haven" },
-};
+  path: "/speaklife-vs-haven",
+});
 
 const faqSchema = {
   "@context": "https://schema.org",
