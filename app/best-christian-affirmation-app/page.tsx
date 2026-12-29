@@ -99,7 +99,7 @@ export default function BestAffirmationApp() {
           <h2 className="text-2xl font-bold text-[#1a1a1a] mb-6" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>Are Christian Affirmations Biblical?</h2>
           <p className="text-gray-600 leading-relaxed mb-4">Yes. Speaking God's Word is a biblical practice with deep roots:</p>
           <ul className="space-y-3 mb-10">
-            {["Proverbs 18:21 — 'Death and life are in the power of the tongue.'","Romans 10:17 — 'Faith comes by hearing, and hearing by the Word of God.'","Joshua 1:8 — 'Keep this Book of the Law always on your lips.'","Hebrews 10:23 — 'Hold fast to the hope we profess.'"].map(v => (
+            {["Proverbs 18:21 — 'Death and life are in the power of the tongue.'","Romans 10:17 — 'Faith comes by hearing, and hearing by the Word of God.'","Joshua 1:8 — 'This Book of the Law shall not depart from your mouth.'","Hebrews 10:23 — 'Let us hold fast the confession of our hope without wavering.'"].map(v => (
               <li key={v} className="flex items-start gap-3 text-gray-600 text-sm"><span className="text-[#c9a84c] font-bold mt-0.5">✓</span>{v}</li>
             ))}
           </ul>
